@@ -1,9 +1,9 @@
----
+<!-- ---
 layout: archive
 title: "Beyond the Lab"
 permalink: /life/
 author_profile: true
----
+--- -->
 
 Outside research, I enjoy picking up a few small side quests along the way...
 
